@@ -1,6 +1,7 @@
 #include <iostream>
 using namespace std;
 
+//This is structure
 struct part
 {
     int modelnum;
